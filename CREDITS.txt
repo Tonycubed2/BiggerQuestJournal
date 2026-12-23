@@ -1,0 +1,15 @@
+Bigger Quest Journal - credits and licenses
+
+Bigger Quest Journal by tonycubed2. Licensed under the GNU General Public License v3.0 or later (LICENSE.txt).
+Source code: https://github.com/Tonycubed2/BiggerQuestJournal
+
+Built with:
+- CommonLibSSE-NG (https://github.com/alandtse/CommonLibSSE-NG): GPL-3.0-or-later with the Modding Exception and
+  GPL-3.0 Linking Exception (with Corresponding Source). Originally based on CommonLibSSE by Ryan McKenzie (MIT,
+  Copyright (c) 2018 Ryan-rsm-McKenzie). Because this plugin links CommonLibSSE-NG, it is licensed GPL-3.0-or-later
+  and its full source is available at the link above.
+- SKSE Menu Framework header by Thiago Kaique (MIT, Copyright (c) 2024 Thiago Kaique), src/SKSEMenuFramework_LICENSE.txt
+- spdlog (MIT, Gabi Melman) and fmt (MIT, Victor Zverovich), through CommonLibSSE-NG
+- SKSE by the SKSE team (ianpatt, behippo, plus others), Address Library for SKSE Plugins by meh321
+
+Made with the help of AI (Claude by Anthropic).
